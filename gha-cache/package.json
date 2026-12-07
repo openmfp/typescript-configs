@@ -26,6 +26,10 @@
     "typescript": "5.9.3"
   },
   "overrides": {
+    "node-jq": {
+      "tar": "8.0.2",
+      "zod": "4.6.6"
+    },
     "undici": "6.29.1"
   }
 }
